@@ -1,0 +1,9 @@
+<launch>
+
+	<node pkg="velpub" type="detect_line2.py" name="detect_line" cwd="node" output="screen">
+
+
+	</node>
+  
+
+</launch>

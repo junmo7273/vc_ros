@@ -1,0 +1,39 @@
+<launch>
+
+	<node pkg="eprobot_start" type="ai_racecar.py" name="base_control" output="screen">
+		
+		<param name="base_kp"    type="double" value="1000.5"/>
+		<param name="base_ki"    type="double" value="100.8"/>
+		<param name="base_kd"    type="double" value="0.0"/> 
+		
+		<param name="base_kv"    type="double" value="1.0"/>
+	</node>
+
+        <node pkg="velpub" type="vth2ros.py" name="vth2ros" cwd="node" output="screen">
+		<param name="Speed_stright"    type="double" value="0.205"/>
+		<param name="K_curve"    type="double" value="0.01"/>
+		<param name="Max_angular_curve"    type="double" value="3.5"/>
+                	<param name="P"    type="double" value="0.020"/>
+	            	<param name="I"    type="double" value="0.002"/>
+	            	<param name="D"    type="double" value="0.019"/>
+                <param name="DeadArea"    type="double" value="4.0"/>
+	</node>
+	
+	
+    <!--include file="$(find robot_navigation)/launch/lidar/$(arg lidar_type).launch"-->
+	<!--include file="$(find robot_navigation)/launch/lidar/rplidar.launch">
+        <arg name="lidar_frame"            value="$(arg lidar_frame)"/>
+    </include-->
+  
+	<!--node pkg="eprobot_joy" type="eprobot_joy_node" name="joy_controller" output="screen">
+		<param name="joystick_device"     type="string" value="/dev/input/js0"/>  
+		<param name="maxLinear_x"    type="double" value="0.5"/>
+		<param name="maxLinear_y"    type="double" value="0.2"/>
+		<param name="maxAngular_z"   type="double" value="3.5"/> 
+		<param name="joystick_mode"   type="int" value="2"/>
+	</node>
+	-->
+  
+
+
+</launch>

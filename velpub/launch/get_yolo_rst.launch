@@ -1,0 +1,26 @@
+<launch>
+
+
+        <node pkg="velpub" type="velpub.py" name="velpub" cwd="node" output="screen">		
+
+
+	</node>
+	
+	
+    <!--include file="$(find robot_navigation)/launch/lidar/$(arg lidar_type).launch"-->
+	<!--include file="$(find robot_navigation)/launch/lidar/rplidar.launch">
+        <arg name="lidar_frame"            value="$(arg lidar_frame)"/>
+    </include-->
+  
+	<!--node pkg="eprobot_joy" type="eprobot_joy_node" name="joy_controller" output="screen">
+		<param name="joystick_device"     type="string" value="/dev/input/js0"/>  
+		<param name="maxLinear_x"    type="double" value="0.5"/>
+		<param name="maxLinear_y"    type="double" value="0.2"/>
+		<param name="maxAngular_z"   type="double" value="3.5"/> 
+		<param name="joystick_mode"   type="int" value="2"/>
+	</node>
+	-->
+  
+  
+
+</launch>
