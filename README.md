@@ -20,8 +20,10 @@ your_project/
 ├──CMakeList.txt           
 ├── package.xml             
 ~~~
-## Training
-To **train** the model, run this command:
+## Run & Evaluation
+To **run** the model, run this command:
    ```bash
-   python train.py
+   roslaunch  detect_line.launch
+   roslaunch  get_yolo_rst.launch
+   roslaunch  Alcar_move.launch
    ```
